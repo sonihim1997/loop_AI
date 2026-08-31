@@ -60,7 +60,7 @@ async function seedWorkspace(workspaceName: string, feedbackCount: number) {
   })
 
   // --- Users: one per role ---
-  const passwordHash = await bcrypt.hash('password123', 10)
+  const passwordHash = await bcrypt.hash('admin@123', 10)
 
   const admin = await prisma.user.create({
     data: {
