@@ -184,7 +184,7 @@ async function main() {
   await seedWorkspace('Acme Inc', 30)
   await seedWorkspace('Globex Corp', 25)
 
-  console.log('Done. Demo logins (all use password: password123):')
+  console.log('Done. Demo logins (all use password: admin@123):')
   console.log('  admin@acmeinc.com / analyst@acmeinc.com / viewer@acmeinc.com')
   console.log('  admin@globexcorp.com / analyst@globexcorp.com / viewer@globexcorp.com')
 }
